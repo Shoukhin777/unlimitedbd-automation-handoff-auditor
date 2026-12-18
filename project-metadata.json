@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-automation-handoff-auditor",
+  "title": "Automation Handoff Auditor",
+  "summary": "Audit migration of cloud-scheduled workloads to local owners using scope parity, recent independent successful runs and overlap detection.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Bounded JSON; synthetic example and contract cases included",
+    "outputs": "Deterministic JSON decision evidence; no external side effects",
+    "limitations": "Checks supplied records only. No task creation, pausing, timer installation, or live handoff; compare full workflow behavior independently."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py",
+    "cases.json"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "automation",
+    "migration",
+    "scheduler",
+    "local-first",
+    "operations",
+    "python",
+    "open-source",
+    "unlimitedbd-labs"
+  ],
+  "hashtags": [
+    "#Automation",
+    "#Migration",
+    "#Scheduler",
+    "#LocalFirst",
+    "#Operations",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Audit migration of cloud-scheduled workloads to local owners using scope parity, recent independent successful runs and overlap detection. Checks supplied records only. No task creation, pausing, timer installation, or live handoff; compare full workflow behavior independently.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

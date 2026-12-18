@@ -1,0 +1,11 @@
+# Automation Handoff Auditor
+
+> Audit migration of cloud-scheduled workloads to local owners using scope parity, recent independent successful runs and overlap detection.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Checks supplied records only. No task creation, pausing, timer installation, or live handoff; compare full workflow behavior independently.

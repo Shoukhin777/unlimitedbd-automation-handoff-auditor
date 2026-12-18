@@ -1,0 +1,194 @@
+[
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": true,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60,
+        "last_success": 95,
+        "verified": true
+      }
+    },
+    {
+      "migration_certified": true,
+      "issues": []
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": true,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": true,
+        "scope": [
+          "scan"
+        ],
+        "interval": 30,
+        "last_success": 95,
+        "verified": true
+      }
+    },
+    {
+      "migration_certified": false,
+      "eligible_for_manual_handoff_review": true,
+      "issues": [
+        "overlap_review"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": true,
+        "scope": [
+          "other"
+        ],
+        "interval": 60,
+        "last_success": 95,
+        "verified": true
+      }
+    },
+    {
+      "migration_certified": false,
+      "issues": [
+        "missing_scope"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": true,
+        "scope": [
+          "scan"
+        ],
+        "interval": 120,
+        "last_success": 95,
+        "verified": true
+      }
+    },
+    {
+      "issues": [
+        "slower_cadence"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": true,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60,
+        "last_success": 80,
+        "verified": true
+      }
+    },
+    {
+      "issues": [
+        "local_run_unverified"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60,
+        "last_success": 95,
+        "verified": true
+      }
+    },
+    {
+      "issues": [
+        "local_disabled",
+        "no_active_owner"
+      ]
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "max_age": 20,
+      "cloud": {
+        "enabled": false,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60
+      },
+      "local": {
+        "enabled": true,
+        "scope": [
+          "scan"
+        ],
+        "interval": 60,
+        "last_success": 101,
+        "verified": true
+      }
+    },
+    {
+      "issues": [
+        "local_run_unverified"
+      ]
+    }
+  ]
+]

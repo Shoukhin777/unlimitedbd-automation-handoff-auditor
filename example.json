@@ -1,0 +1,20 @@
+{
+  "now": 100,
+  "max_age": 20,
+  "cloud": {
+    "enabled": false,
+    "scope": [
+      "scan"
+    ],
+    "interval": 60
+  },
+  "local": {
+    "enabled": true,
+    "scope": [
+      "scan"
+    ],
+    "interval": 60,
+    "last_success": 95,
+    "verified": true
+  }
+}
